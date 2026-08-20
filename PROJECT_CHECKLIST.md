@@ -1,0 +1,29 @@
+# Submission Checklist
+
+- [ ] Kaggle `house_prices.csv` downloaded
+- [ ] Notebook runs from top to bottom
+- [ ] At least 4 EDA plots generated
+- [ ] Price cleaned from Lac/Cr/text values
+- [ ] Areas normalized to sqft
+- [ ] Floor parsed
+- [ ] Missing numeric values handled
+- [ ] Top-50 locations retained, others grouped as `other`
+- [ ] Useless columns excluded
+- [ ] Price-per-sqft outliers removed
+- [ ] Linear Regression trained
+- [ ] Random Forest trained
+- [ ] MAE, RMSE, R² reported
+- [ ] Predicted vs actual plot generated
+- [ ] Model winner justified
+- [ ] Optional 5-fold CV completed
+- [ ] `backend/models/house_price.pkl` generated
+- [ ] `backend/models/locations.json` generated
+- [ ] `sync_model_artifacts.py` run
+- [ ] FastAPI `/health` works
+- [ ] FastAPI `/predict` works
+- [ ] At least 2 tests pass
+- [ ] React frontend starts on port 5173
+- [ ] Full form → API → result flow verified
+- [ ] README checked
+- [ ] GitHub repository is public/accesssible as required by the assignment
+- [ ] GitHub link submitted individually
